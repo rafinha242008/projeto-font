@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos - Barbearia</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="caixa">
+            <h1><img src="img/logo.png" alt="Logo da Barbearia"></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="Contatos.html">Contatos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contato">
+        <h2 class="titulo-principal">Entre em Contato</h2>
+        
+        <div class="container-contato">
+            <section class="formulario-contato">
+                <form>
+                    <div class="campo">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="servico">Serviço de interesse:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="servico" value="cabelo">
+                                <span class="checkmark"></span>
+                                Corte de Cabelo
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="servico" value="barba">
+                                <span class="checkmark"></span>
+                                Corte de Barba
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" name="servico" value="combo">
+                                <span class="checkmark"></span>
+                                Cabelo + Barba
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem aqui..." required></textarea>
+                    </div>
+                    
+                    <div class="campo">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="newsletter" required>
+                            <span class="checkmark"></span>
+                            Desejo receber novidades e promoções por e-mail
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="botao-enviar">Enviar Mensagem</button>
+                </form>
+            </section>
+
+            <section class="informacoes-contato">
+                <h3>Nossos Contatos</h3>
+                
+                <div class="info-item">
+                    <img src="img/2gokPvALKE9i0bPPcRy2gD2pplb-mobile.jpg"Ícone de telefone">
+                    <div>
+                        <p class="info-titulo">Telefone</p>
+                        <p>(44) 98279-6848</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <img src="img/10000486.jpg" alt="Ícone do WhatsApp">
+                    <div>
+                        <p class="info-titulo">WhatsApp</p>
+                        <p>(44) 98279-6848</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <img src="img/Gmail_Confidential_Mode_w580_h355.jpg" alt="Ícone de e-mail">
+                    <div>
+                        <p class="info-titulo">E-mail</p>
+                        <p>contato.barbearia@gmail.com.br</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <img src="img/localizacao_53876-25530.avif"Ícone de endereço">
+                    <div>
+                        <p class="info-titulo">Endereço</p>
+                        <p>Rua da Barbearia, 823<br>Centro - São Paulo/SP</p>
+                    </div>
+                </div>
+                
+                <div class="horario-funcionamento">
+                    <h3>Horário de Funcionamento</h3>
+                    <p><strong>Segunda a Sexta:</strong> 8h às 17h</p>
+                    <p><strong>Sábado:</strong> 9h às 18h</p>
+                    <p><strong>Domingo:</strong> Fechado</p>
+                </div>
+                
+                <div class="redes-sociais">
+                    <h3>Redes Sociais</h3>
+                    <div class="icones-redes">
+                        <a href="#"><img src="img/icone-de-midia-social-do-facebook-3d_466778-4384.avif" alt="Facebook"></a>
+                        <a href="#"><img src="img/icone-de-logotipo-de-vetor-do-instagram-logotipo-de-midia-social_901408-392.avif" alt="Instagram"></a>
+                        <a href="#"><img src="img/twitter--600.png"Twitter"></a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+<footer>
+    <img src="img/logo-branco.png">
+    <p class="copyright"> &copy; 2025 Rafael</p> 
+
+</footer>
+    
+</body>
+</html>
